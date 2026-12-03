@@ -1,17 +1,17 @@
 {
-  "version": "2.43.1",
-  "tag": "v2.43.1",
-  "notes": "Five fixes and small features from the 11-29 Discord sweep.\n\nScreenScraper: signing in now starts the box fetch for every game in the library. Before, the renderer asked once per run as covers loaded, so an account added after startup fetched nothing until the launcher restarted. A successful sign-in asks about the whole library and clears any per-run retry marks from an earlier login.\n\nPokeDaisy: version 1.6.2.2, served from our CDN. The project left GitHub, so a console without the cores could not download them. The project's own zip is on the CDN unchanged, with its source archive beside it. A console that already holds the older cores keeps them.\n\nSCCM Retro app: an emuMMC's size no longer counts the unused space after it. The Grow and size screens drew everything from the emuMMC's start to the card's end as emuMMC. With the installer's list the real size shows and the rest reads Unused; without one, a span longer than hekate can make reads \"emuMMC and the space after it\". No install or grow figure changes.\n\nOn the web page: Open folder buttons on the texture pack, shader cache, save, BIOS and screenshot rows, and \"Open downloaded game location\" in the PC games box.\n\nBuilders: every build shows percent and time left in one line over the Cancel button, both on the web page and in the launcher's Build row on a game's page.\n\nWiFi: a network that needs a sign-in page is detected and its page opens inside the launcher, drivable by pad, touch and the on-screen keyboard.\n\n3DS: an update or DLC .cia is installed into Azahar directly instead of becoming a tile.\n\nx86_64 ports: the launcher now supplies the GCC runtime that box64 needs. The image's box64 package leaves out box64's own x86_64 libgcc_s.so.1 and libstdc++.so.6, so an x86_64 program without its own copies stopped at \"Loading needed libs in elf\". A port that holds an x86_64 program now gets those two files, downloaded once from the CDN.",
-  "url": "https://github.com/SocalConsoleModding/SCCM-Retro-Updates/releases/download/v2.43.1/sccm-retro-update-2.43.1.tar.gz",
-  "sha256": "50e320daea24b31afb6beb9ea103614141b21611eafbce83dcb3700f539bbd37",
-  "size": 455219200,
-  "buildId": "20261130223642",
-  "publishedAt": "2026-11-30T22:41:03.658Z",
+  "version": "2.43.2",
+  "tag": "v2.43.2",
+  "notes": "Fixes and small features from the 12-02 Discord sweep and a customer email.\n\nSticks: a calibrated stick that rests off centre no longer drifts in PS1, PS2, 3DS, Wii U and the other RetroArch consoles. Before, only GameCube and Wii allowed for where the stick rests.\n\nWii: a controller with no Wii Remote type of its own now takes the game's, and a save state remembers the types it was made with, so a state made on one controller loads on another.\n\nDS: a new Swap the screens hotkey for melonDS and melonDS DS, under Controllers, your controller's Options, Set hotkeys. And one contact the panel thinks is resting on the glass no longer blocks every tap in melonDS DS and DraStic.\n\nDreamcast: .cue and .bin games copied into the Dreamcast folder now show up. A failed disc conversion says why in the import log.\n\nx86_64 ports: a program no longer gets its own path as an argument, a port's working folder is its own folder, and launchers built on .NET get the OpenSSL they need. A port that still fails names the missing library in its log.\n\nCustom ports: a port stuck in a small window gets a log line naming its window and the \"windowClass\" line to add to sccm-port.json.\n\nSCCM Retro app: Install can now use a Linux partition that lies in front of the FAT32 side. The first Install on such a card stops once more, and the second offers the choice. Tested on card images, not on a real card laid out that way.",
+  "url": "https://github.com/SocalConsoleModding/SCCM-Retro-Updates/releases/download/v2.43.2/sccm-retro-update-2.43.2.tar.gz",
+  "sha256": "a47bffec2c841de7b50ad3b475d41c2b4d7a3cac77bda94598b560ae6af3a0d4",
+  "size": 455229440,
+  "buildId": "20261203144848",
+  "publishedAt": "2026-12-03T14:53:16.217Z",
   "deps": "c5d502a222ab3effed73a098cc57b080c7cb927a9dc18421bfb25354e1d5a5bc",
   "full": {
-    "url": "https://github.com/SocalConsoleModding/SCCM-Retro-Updates/releases/download/v2.43.1/sccm-retro-update-2.43.1-full.tar.gz",
-    "sha256": "c74aaf33e183c30623c205e8121942870d45e9a0525fc1a8e59e5f34d97b9619",
-    "size": 632401920
+    "url": "https://github.com/SocalConsoleModding/SCCM-Retro-Updates/releases/download/v2.43.2/sccm-retro-update-2.43.2-full.tar.gz",
+    "sha256": "2c0c8ae6d7185c15b1087be1c00644b235c9a122f34420236b4d774cd72cdbe4",
+    "size": 632412160
   },
   "stable": {
     "version": "2.43.0",
